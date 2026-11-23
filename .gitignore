@@ -1,0 +1,19 @@
+# ===== 原始行情数据（约 90 MB，可用 fetch_*.py 重新拉取）=====
+03_回测结果/bars1m_*.csv
+03_回测结果/bars5m_*.csv
+03_回测结果/bars_cache.json
+
+# ===== 他人开源项目（不重复上传）=====
+01_参考资料/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 系统与临时 =====
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.bak
